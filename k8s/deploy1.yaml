@@ -29,7 +29,7 @@ spec:
 
       containers:
         - name: ot-light
-          image: "registry.buildpiper.in/automation-682046mu117xjpt/dev/devcommunity:${BP_IMAGE_TAG}"
+          image: "mohitmaikhuri03/otms-employee:${BP_IMAGE_TAG}"
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
@@ -42,4 +42,4 @@ spec:
               memory: 64Mi
 
       imagePullSecrets:
-        - name: bp-ecr-repo-regcred
+        - name: otms-dummy
