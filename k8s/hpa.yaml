@@ -2,7 +2,7 @@ apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
   name: ot-light-hpa
-  namespace: sr-test
+  namespace: test-6
 spec:
   scaleTargetRef:
     apiVersion: apps/v1
