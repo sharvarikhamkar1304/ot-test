@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: ot-light
-  namespace: sr-test
+  namespace: test-6
   labels:
     app: ot-light
 
